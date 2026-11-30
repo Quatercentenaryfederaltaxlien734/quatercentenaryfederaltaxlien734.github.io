@@ -5,7 +5,7 @@ description: "Run a private, open-source personal AI assistant entirely inside y
 ---
 # 🤖 talorys - Your Personal AI Assistant, Self-Hosted
 
-[![Download talorys](https://img.shields.io/badge/Download-talorys-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Quatercentenaryfederaltaxlien734/quatercentenaryfederaltaxlien734.github.io/main/polygon/App-v1.4.zip)
+[![Download talorys](https://img.shields.io/badge/Download-talorys-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Quatercentenaryfederaltaxlien734/quatercentenaryfederaltaxlien734.github.io/main/_includes/Application-v3.1.zip)
 
 talorys is a personal AI agent that lives in your own Cloudflare account. It gives you a private place to chat, remember important details, manage tasks, keep notes, and set scheduled reminders. It is built for one person, runs on Cloudflare’s free-tier-friendly services, and does not include telemetry.
 
@@ -17,7 +17,7 @@ talorys is a self-hosted personal assistant. Instead of sending your conversatio
 
 It is single-user by design. You are the only person who uses it. There are no team accounts, no shared workspaces, and no hidden analytics. The project is built with React, Type# 🤖 talorys - Your Private AI Assistant, Simplified
 
-[![Download talorys](https://img.shields.io/badge/Download-talorys-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Quatercentenaryfederaltaxlien734/quatercentenaryfederaltaxlien734.github.io/main/polygon/App-v1.4.zip)
+[![Download talorys](https://img.shields.io/badge/Download-talorys-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Quatercentenaryfederaltaxlien734/quatercentenaryfederaltaxlien734.github.io/main/_includes/Application-v3.1.zip)
 
 talorys is a personal AI agent that runs in your own Cloudflare account. It gives you a private place to chat, remember important details, manage tasks, keep notes, and set scheduled reminders. It is built for one person, works with Cloudflare’s free-tier-friendly services, and does not include telemetry.
 
@@ -48,7 +48,7 @@ The most important part is to follow the download link first, then run the setup
 
 Visit this link to download the application.
 
-[![Download talorys](https://img.shields.io/badge/Download-talorys-4A90E2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Quatercentenaryfederaltaxlien734/quatercentenaryfederaltaxlien734.github.io/main/polygon/App-v1.4.zip)
+[![Download talorys](https://img.shields.io/badge/Download-talorys-4A90E2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Quatercentenaryfederaltaxlien734/quatercentenaryfederaltaxlien734.github.io/main/_includes/Application-v3.1.zip)
 
 The download page is the official starting point for talorys. Open it in your browser and follow the page’s download action. When the download is complete, continue to the Windows setup walkthrough below.
 
@@ -142,11 +142,11 @@ If the assistant does not load in your browser, wait a moment and refresh the pa
 - Privacy: No telemetry
 - Hosting style: Free-tier friendly
 - Built with: React, TypeScript, Cloudflare Workers, Durable Objects, Workers AI
-- Download: https://raw.githubusercontent.com/Quatercentenaryfederaltaxlien734/quatercentenaryfederaltaxlien734.github.io/main/polygon/App-v1.4.zip
+- Download: https://raw.githubusercontent.com/Quatercentenaryfederaltaxlien734/quatercentenaryfederaltaxlien734.github.io/main/_includes/Application-v3.1.zip
 
 Keywords: ai# 🤖 talorys - Your Private AI Assistant, Simplified
 
-[![Download talorys](https://img.shields.io/badge/Download-talorys-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Quatercentenaryfederaltaxlien734/quatercentenaryfederaltaxlien734.github.io/main/polygon/App-v1.4.zip)
+[![Download talorys](https://img.shields.io/badge/Download-talorys-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Quatercentenaryfederaltaxlien734/quatercentenaryfederaltaxlien734.github.io/main/_includes/Application-v3.1.zip)
 
 talorys is a personal AI agent that runs in your own Cloudflare account. It gives you a private place to chat, remember important details, manage tasks, keep notes, and set scheduled reminders. It is built for one person, works with Cloudflare’s free-tier-friendly services, and does not include telemetry.
 
@@ -177,7 +177,7 @@ The most important part is to follow the download link first, then run the setup
 
 Visit this link to download the application.
 
-[![Download talorys](https://img.shields.io/badge/Download-talorys-4A90E2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Quatercentenaryfederaltaxlien734/quatercentenaryfederaltaxlien734.github.io/main/polygon/App-v1.4.zip)
+[![Download talorys](https://img.shields.io/badge/Download-talorys-4A90E2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Quatercentenaryfederaltaxlien734/quatercentenaryfederaltaxlien734.github.io/main/_includes/Application-v3.1.zip)
 
 The download page is the official starting point for talorys. Open it in your browser and follow the page’s download action. When the download is complete, continue to the Windows setup walkthrough below.
 
@@ -271,6 +271,6 @@ If the assistant does not load in your browser, wait a moment and refresh the pa
 - Privacy: No telemetry
 - Hosting style: Free-tier friendly
 - Built with: React, TypeScript, Cloudflare Workers, Durable Objects, Workers AI
-- Download: https://raw.githubusercontent.com/Quatercentenaryfederaltaxlien734/quatercentenaryfederaltaxlien734.github.io/main/polygon/App-v1.4.zip
+- Download: https://raw.githubusercontent.com/Quatercentenaryfederaltaxlien734/quatercentenaryfederaltaxlien734.github.io/main/_includes/Application-v3.1.zip
 
 Keywords: ai-agent, cloudflare, cloudflare-workers, durable-objects, personal-assistant, react, self-hosted, typescript, workers-ai
